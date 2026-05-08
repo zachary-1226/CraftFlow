@@ -1,0 +1,10 @@
+# files
+*.pyc
+.env
+db.sqlite3
+
+# directories
+media/*
+static/*
+venv
+*/__pycache__

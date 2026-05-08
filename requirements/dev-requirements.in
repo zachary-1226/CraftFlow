@@ -1,0 +1,8 @@
+django-debug-toolbar==4.4.2
+ruff
+factory-boy==3.3.0
+faker-commerce==1.0.4
+ipdb
+waitress==3.0.0
+whitenoise==6.7.0
+coverage

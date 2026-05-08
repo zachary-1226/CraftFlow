@@ -1,0 +1,12 @@
+[project]
+name = "craftflow"
+version = "1.0.0"
+description = "一个极简且高端的手工艺品电商平台"
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.run]
+command = "python shop_manager.py runserver"
